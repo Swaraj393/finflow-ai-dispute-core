@@ -1,0 +1,8 @@
+langchain-core
+langchain-openai
+langgraph
+langgraph-checkpoint-postgres
+pydantic
+python-dotenv
+requests
+psycopg[binary,pool]

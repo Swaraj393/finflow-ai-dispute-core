@@ -1,0 +1,15 @@
+# Secret Environment variables (Contains database passwords & LLM keys)
+.env
+
+# Python Virtual Environment
+myenv/
+venv/
+.venv/
+
+# Python caching files (Compiled bytecode)
+**/__pycache__/
+*.py[cod]
+
+# Temporary operating system files
+.DS_Store
+pip_tmp/
